@@ -1,0 +1,152 @@
+/* ─── Landing Page ────────────────────────────────────────────────────────── */
+
+/*
+ * Background image sourced from Unsplash (free to use).
+ * A lush tropical greenhouse provides immersive atmosphere.
+ */
+.landing {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('https://images.unsplash.com/photo-1585320806297-9794b3e4aaae?w=1600&q=85');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  overflow: hidden;
+}
+
+.landing__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(18, 42, 15, 0.82) 0%,
+    rgba(30, 60, 25, 0.65) 50%,
+    rgba(10, 30, 10, 0.80) 100%
+  );
+}
+
+.landing__content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 680px;
+  padding: 3rem 2rem;
+  animation: fadeUp 0.9s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.landing__leaf {
+  display: block;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  animation: sway 4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-6deg); }
+  50%       { transform: rotate(6deg); }
+}
+
+.landing__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.landing__tagline {
+  font-size: 1.15rem;
+  color: rgba(255,255,255,0.75);
+  font-style: italic;
+  margin-bottom: 2rem;
+  letter-spacing: 0.04em;
+}
+
+.landing__about {
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 2rem;
+  margin-bottom: 2.5rem;
+  text-align: left;
+}
+
+.landing__about p {
+  color: rgba(255, 255, 255, 0.90);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.landing__about strong {
+  color: #a8d4a0;
+}
+
+/* ─── Shared Buttons ─────────────────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.75rem 2rem;
+  border-radius: 100px;
+  transition: all var(--transition);
+  letter-spacing: 0.02em;
+}
+
+.btn--hero {
+  background: var(--clr-accent);
+  color: #fff;
+  font-size: 1.1rem;
+  padding: 0.9rem 2.6rem;
+  box-shadow: 0 8px 32px rgba(200, 132, 58, 0.45);
+}
+
+.btn--hero:hover {
+  background: var(--clr-accent-lt);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(200, 132, 58, 0.55);
+}
+
+.btn--primary {
+  background: var(--clr-primary);
+  color: #fff;
+}
+
+.btn--primary:hover {
+  background: var(--clr-primary-lt);
+  transform: translateY(-1px);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--clr-primary);
+  border: 2px solid var(--clr-primary);
+}
+
+.btn--outline:hover {
+  background: var(--clr-primary);
+  color: #fff;
+}
+
+.btn:disabled {
+  background: var(--clr-border);
+  color: var(--clr-text-muted);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

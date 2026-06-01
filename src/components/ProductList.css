@@ -1,0 +1,167 @@
+/* ─── Product Page ──────────────────────────────────────────────────────── */
+.product-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.product-page__header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.product-page__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: var(--clr-primary);
+  margin-bottom: 0.5rem;
+}
+
+.product-page__subtitle {
+  color: var(--clr-text-muted);
+  font-size: 1.05rem;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* ─── Category Section ───────────────────────────────────────────────────── */
+.category-section {
+  margin-bottom: 3.5rem;
+}
+
+.category-section__title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--clr-primary);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--clr-border);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.category-section__icon {
+  font-size: 1.4rem;
+}
+
+/* ─── Plant Grid ─────────────────────────────────────────────────────────── */
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ─── Plant Card ─────────────────────────────────────────────────────────── */
+.plant-card {
+  background: var(--clr-surface);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--clr-border);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.plant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.plant-card__img-wrap {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  background: #e8f0e6;
+}
+
+.plant-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.plant-card:hover .plant-card__img {
+  transform: scale(1.05);
+}
+
+.plant-card__category-tag {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  background: rgba(45, 90, 39, 0.85);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 100px;
+  text-transform: uppercase;
+}
+
+.plant-card__body {
+  padding: 1rem 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.35rem;
+}
+
+.plant-card__name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--clr-text);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.plant-card__desc {
+  font-size: 0.82rem;
+  color: var(--clr-text-muted);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.plant-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.75rem;
+  gap: 0.5rem;
+}
+
+.plant-card__price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--clr-primary);
+}
+
+.plant-card__btn {
+  background: var(--clr-primary);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.45rem 1rem;
+  border-radius: 100px;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+
+.plant-card__btn:hover:not(:disabled) {
+  background: var(--clr-primary-lt);
+  transform: translateY(-1px);
+}
+
+.plant-card__btn:disabled {
+  background: #c8e6c4;
+  color: var(--clr-primary);
+  font-weight: 600;
+  cursor: default;
+}
+
+.plant-card__btn--added {
+  background: #c8e6c4 !important;
+  color: var(--clr-primary) !important;
+}
