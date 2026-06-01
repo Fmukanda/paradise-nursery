@@ -2,7 +2,7 @@
 
 A React + Redux shopping application where users can browse and purchase beautiful houseplants.
 
-**Live Demo:** https://&lt;your-github-username&gt;.github.io/paradise-nursery/
+**Live Demo:** [View the application](https://fmukanda.github.io/paradise-nursery/)
 
 ---
 
